@@ -1,29 +1,22 @@
 # Home
 
-## Project overview
-- **DebtMate** is a full-stack web app for tracking shared expenses, splitting bills, and managing debts among friends or groups.
-- Provides secure authentication, friend & group management, expense logging, customizable bill splits, and responsive UI.
+## project overview
+- DebtMate is a full‑stack web app for tracking shared expenses, splitting bills & managing debts.
 
-## Key features
-- User Authentication
-- Friend & Group Management
-- Expense Tracking & Bill Splitting
-- Responsive Design
+## key features
+- User auth (JWT + http‑only cookies)
+- Friend & group mgmt
+- Expense tracking & bill splitting
+- Responsive design
 
-## Tech stack overview
-- **Frontend:** React 19, Tailwind CSS, Vite
-- **Backend:** Hono.js, Node.js, TypeScript
-- **Database:** SQLite (default), PostgreSQL (docker branch)
-- **Auth:** JWT in HTTP-only cookies
-- **ORM:** Prisma
+## tech stack overview
+- **Frontend:** React 19, Tailwind CSS, Vite  
+- **Backend:** Hono.js, TypeScript, Node.js  
+- **DB:** SQLite (default) / PostgreSQL (docker branch)  
+- **ORM:** Prisma  
 
-## Quick links
-- [Getting Started]
-- [Project Structure]
-- [Database]
-- [API Reference]
-- [Authentication]
-- [Development Workflow]
-- [Contribution Guidelines]
-- [Troubleshooting]
-- [FAQ]
+## quick links
+- [Getting Started](Getting-Started)
+- [Project Structure](Project-Structure)
+- [API Reference](API-Reference)
+- [Contribution Guidelines](Contribution-Guidelines)
